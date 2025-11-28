@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اربح جوائز يومية</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial;
+            background: #f3f3f3;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .container {
+            max-width: 430px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        img {
+            width: 90%;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #333;
+            font-size: 25px;
+        }
+        p {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+        .btn {
+            display: block;
+            background: #ff5722;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 19px;
+            text-decoration: none;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background: #e64a19;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://i.imgur.com/SzQyq8S.jpeg" alt="Rewards">
+
+    <h1>اربح جوائز وقسائم شراء يومية 🎁</h1>
+
+    <p>
+        شارك الآن للحصول على فرصة ربح بطاقات هدايا، مبالغ مالية، 
+        وقسائم شراء متاحة يومياً للدول العربية والإفريقية.  
+        العملية سهلة وسريعة! فقط اضغط على الزر أسفله وسيتم تحويلك تلقائيًا إلى أفضل عرض متاح في بلدك.
+    </p>
+
+    <!-- 🔥 ضع SmartLink الخاص بك هنا -->
+    <a href="https://redirectapps.org/sl/gpxnk           " class="btn">ابدأ المشاركة الآن</a>
+
+    <p style="color:#777; font-size:14px; margin-top:18px;">
+        عدد الأماكن محدود — سارع قبل انتهاء العروض!
+    </p>
+</div>
+
+</body>
+</html>
+
